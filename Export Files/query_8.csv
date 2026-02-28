@@ -1,0 +1,381 @@
+"order_id","customer_name","restaurant_name","delivery_time"
+1,"Myra","Mumbai Masala 252",55
+3,"Vihaan","Biryani House 138",60
+5,"Manav","Bombay Bistro 68",47
+7,"Anika","Delhi Darbar 198",46
+14,"Neha","Mughal Mahal 164",60
+16,"Atharv","Taste of Punjab 280",55
+19,"Neha","Annapurna Bhavan 194",58
+23,"Ananya","Taste of Punjab 266",56
+29,"Ananya","Mughal Mahal 237",60
+30,"Saanvi","Golden Spoon 203",59
+33,"Vihaan","Mumbai Masala 135",53
+37,"Tanya","Saffron Delight 71",47
+39,"Myra","Dragon Wok 28",51
+40,"Rohan","Urban Tadka 259",46
+41,"Arnav","Flavours of India 251",56
+42,"Arnav","Chai & Chat 17",54
+44,"Lavanya","Rasoi Ghar 188",48
+45,"Manav","Tandoori Nights 127",48
+49,"Arnav","Golden Spoon 149",52
+52,"Aditya","Flavours of India 251",60
+54,"Shreya","Punjabi Dhaba 233",57
+56,"Neha","Punjabi Dhaba 112",51
+57,"Raj","Masala Magic 281",56
+58,"Saanvi","Delhi Darbar 24",49
+59,"Atharv","Mumbai Masala 226",47
+61,"Anjali","The Hungry Panda 85",60
+63,"Karthik","Curry Kingdom 116",48
+64,"Vivaan","Taste of Punjab 217",50
+66,"Neha","Golden Spoon 74",56
+70,"Muhammad","Chai & Chat 284",58
+71,"Aditi","Delhi Darbar 155",58
+76,"Saanvi","Kolkata Kitchen 204",60
+77,"Neha","Curry Kingdom 206",54
+80,"Ishaan","Mumbai Masala 30",47
+82,"Sara","Dragon Wok 84",53
+84,"Nikhil","Chutney Express 172",53
+85,"Pooja","Pizza Junction 40",52
+89,"Siddharth","Chai & Chat 284",46
+93,"Atharv","Rasoi Ghar 150",59
+96,"Aditi","Dragon Wok 158",53
+98,"Riya","Saffron Delight 212",49
+107,"Nikhil","Golden Spoon 208",55
+112,"Tanya","Golden Spoon 255",47
+114,"Swara","Urban Tadka 152",55
+115,"Komal","Saffron Delight 71",53
+118,"Bhavya","Taste of Punjab 16",50
+123,"Siddharth","Curry Kingdom 278",51
+131,"Nandini","South Spice 291",58
+140,"Navya","Delhi Darbar 174",50
+144,"Aditya","The Curry Leaf 151",58
+148,"Tanya","Mumbai Masala 135",56
+149,"Pooja","Golden Spoon 44",54
+150,"Aanya","Chai & Chat 284",53
+152,"Anika","Chai & Chat 258",56
+156,"Reyansh","Taste of Punjab 267",59
+157,"Sara","Pizza Junction 213",56
+159,"Ananya","Punjabi Dhaba 136",51
+160,"Ishaan","The Curry Leaf 142",59
+163,"Sai","Masala Magic 117",48
+165,"Kavya","Burger Factory 265",52
+166,"Ayaan","Pizza Junction 207",56
+167,"Atharv","Mumbai Masala 30",49
+168,"Rahul","Madras Cafe 141",52
+169,"Nikhil","Taste of Punjab 124",58
+175,"Manav","Burger Factory 236",49
+176,"Neha","Annapurna Bhavan 300",52
+177,"Komal","Urban Tadka 288",58
+178,"Meera","Pizza Junction 33",60
+182,"Aarav","Delhi Darbar 176",54
+183,"Saanvi","Biryani House 260",55
+186,"Anjali","Biryani House 241",57
+188,"Aditya","Saffron Delight 71",46
+198,"Karthik","Madras Cafe 109",52
+199,"Yash","The Curry Leaf 193",54
+201,"Anika","Biryani House 64",50
+203,"Aanya","Dragon Wok 215",59
+213,"Atharv","Golden Spoon 140",50
+215,"Aniket","Chai & Chat 214",56
+223,"Shaurya","Golden Spoon 41",56
+225,"Krishna","Chai & Chat 282",58
+226,"Saanvi","Urban Tadka 288",49
+227,"Varun","Annapurna Bhavan 115",55
+230,"Myra","Curry Kingdom 210",59
+232,"Pari","Taste of Punjab 231",57
+234,"Ira","Taste of Punjab 248",57
+235,"Aniket","Golden Spoon 199",58
+237,"Sara","CafÃ© Masaledar 232",46
+240,"Karthik","Burger Factory 92",60
+241,"Vihaan","Urban Tadka 288",56
+242,"Ishita","The Food Studio 147",53
+245,"Tanya","Chai & Chat 53",55
+250,"Rohan","Mumbai Masala 96",52
+253,"Pari","Delhi Darbar 155",55
+254,"Swara","Golden Spoon 270",53
+260,"Komal","Pizza Junction 264",51
+263,"Arnav","Annapurna Bhavan 218",54
+266,"Aanya","Biryani House 133",48
+267,"Raj","Chai & Chat 200",54
+270,"Tanya","Taste of Punjab 16",54
+274,"Simran","Madras Cafe 109",52
+275,"Ishita","Chutney Express 100",56
+284,"Bhavya","Delhi Darbar 39",60
+287,"Simran","Masala Magic 69",52
+293,"Deepak","Mumbai Masala 135",56
+295,"Krishna","Delhi Darbar 181",50
+297,"Vivaan","Mumbai Masala 96",58
+302,"Shaurya","Mumbai Masala 146",48
+303,"Meera","Burger Factory 88",58
+308,"Rohan","Chai & Chat 1",47
+309,"Bhavya","Annapurna Bhavan 272",50
+311,"Vihaan","Mumbai Masala 146",46
+312,"Aditya","Bombay Bistro 296",53
+315,"Neha","CafÃ© Masaledar 105",55
+316,"Aniket","Taste of Punjab 248",56
+319,"Manav","CafÃ© Masaledar 47",58
+321,"Tanya","Taste of Punjab 267",58
+323,"Nikhil","The Food Studio 147",58
+330,"Anjali","Spice Villa 295",48
+331,"Varun","Delhi Darbar 174",49
+333,"Manav","Masala Magic 162",53
+336,"Dhruv","The Food Studio 94",51
+340,"Nandini","Madras Cafe 141",52
+341,"Pooja","CafÃ© Masaledar 66",47
+344,"Shaurya","Dragon Wok 52",59
+345,"Saanvi","Kolkata Kitchen 122",59
+347,"Myra","South Spice 93",56
+349,"Vivaan","South Spice 243",46
+353,"Krishna","The Hungry Panda 132",46
+354,"Rahul","Bombay Bistro 296",54
+355,"Amit","Taste of Punjab 167",51
+356,"Arjun","Punjabi Dhaba 196",49
+357,"Shreya","Chai & Chat 173",59
+366,"Raj","Kolkata Kitchen 240",55
+367,"Rohan","Curry Kingdom 91",49
+368,"Reyansh","Annapurna Bhavan 223",60
+369,"Meera","Saffron Delight 277",48
+370,"Manav","Pizza Junction 156",53
+373,"Riya","The Curry Leaf 192",55
+375,"Sara","Mumbai Masala 146",54
+385,"Yash","Taste of Punjab 267",50
+386,"Pari","Punjabi Dhaba 112",60
+390,"Pooja","Rasoi Ghar 250",55
+392,"Reyansh","Golden Spoon 249",55
+395,"Atharv","Rasoi Ghar 188",60
+397,"Anjali","Golden Spoon 199",51
+401,"Pooja","Chai & Chat 26",58
+402,"Karthik","Mumbai Masala 252",60
+403,"Aniket","Bombay Bistro 189",59
+404,"Ananya","Pizza Junction 156",53
+405,"Diya","Delhi Darbar 198",53
+409,"Anika","Rasoi Ghar 191",47
+417,"Ishaan","Rasoi Ghar 250",56
+420,"Sara","Punjabi Dhaba 196",53
+422,"Aditya","Mughal Mahal 229",52
+426,"Deepak","Urban Tadka 288",53
+429,"Ishita","Bombay Bistro 87",48
+433,"Deepak","Punjabi Dhaba 276",54
+438,"Sai","Masala Magic 162",54
+443,"Aanya","Saffron Delight 45",59
+444,"Diya","Taste of Punjab 124",47
+446,"Meera","Saffron Delight 71",53
+449,"Ishaan","Bombay Bistro 211",60
+451,"Vivaan","South Spice 291",58
+453,"Komal","Rasoi Ghar 95",50
+454,"Ira","Curry Kingdom 210",46
+455,"Meera","CafÃ© Masaledar 105",48
+457,"Anika","Pizza Junction 161",56
+458,"Yash","Taste of Punjab 267",49
+462,"Shaurya","Kolkata Kitchen 73",48
+466,"Vivaan","Urban Tadka 269",52
+470,"Arjun","Tandoori Nights 130",51
+471,"Manav","Spice Villa 253",57
+474,"Varun","Chai & Chat 17",58
+476,"Aditya","Urban Tadka 288",57
+480,"Pooja","Saffron Delight 45",58
+482,"Amit","Golden Spoon 67",51
+485,"Ishaan","Delhi Darbar 24",55
+489,"Raj","Chai & Chat 19",50
+496,"Komal","Pizza Junction 20",48
+497,"Sneha","Dragon Wok 79",50
+501,"Anjali","Curry Kingdom 12",60
+507,"Deepak","Burger Factory 197",47
+510,"Pooja","Mughal Mahal 50",49
+513,"Shreya","Burger Factory 88",58
+516,"Komal","South Spice 34",57
+518,"Aditya","Rasoi Ghar 250",58
+523,"Kavya","Annapurna Bhavan 223",57
+527,"Ishaan","Mumbai Masala 244",55
+529,"Raj","Golden Spoon 74",47
+530,"Aanya","Pizza Junction 213",58
+531,"Saanvi","Curry Kingdom 261",48
+535,"Pari","Biryani House 239",53
+536,"Aanya","Pizza Junction 40",54
+537,"Varun","Delhi Darbar 176",50
+539,"Kavya","Royal Tandoor 289",60
+541,"Bhavya","Royal Tandoor 143",59
+542,"Riya","Curry Kingdom 58",57
+544,"Ira","Delhi Darbar 176",58
+545,"Diya","Saffron Delight 212",48
+554,"Sai","Urban Tadka 269",48
+555,"Swara","The Food Studio 99",59
+560,"Sara","Burger Factory 92",51
+563,"Deepak","Pizza Junction 129",51
+572,"Ishaan","Flavours of India 251",54
+574,"Krishna","Flavours of India 61",53
+577,"Ishaan","Chai & Chat 26",49
+578,"Shreya","Masala Magic 55",58
+583,"Aanya","The Curry Leaf 193",51
+584,"Arjun","Mumbai Masala 146",50
+591,"Deepak","Annapurna Bhavan 223",59
+593,"Neha","Chai & Chat 60",48
+596,"Raj","The Hungry Panda 75",49
+599,"Pari","Delhi Darbar 176",58
+602,"Tanya","Tandoori Nights 127",57
+610,"Varun","Annapurna Bhavan 272",47
+613,"Reyansh","Rasoi Ghar 188",55
+614,"Siddharth","Saffron Delight 71",54
+617,"Meera","Masala Magic 63",54
+621,"Riya","Curry Kingdom 12",54
+623,"Yash","Taste of Punjab 267",46
+624,"Riya","Golden Spoon 249",53
+630,"Swara","Chutney Express 177",48
+631,"Kavya","Masala Magic 63",51
+632,"Payal","Masala Magic 80",54
+634,"Yash","Delhi Darbar 174",50
+636,"Sneha","Madras Cafe 48",58
+638,"Aditya","Rasoi Ghar 263",51
+639,"Radhika","South Spice 185",47
+640,"Bhavya","Chutney Express 177",48
+642,"Anika","Pizza Junction 213",58
+643,"Raj","Urban Tadka 269",57
+644,"Radhika","Golden Spoon 140",55
+646,"Kavya","Annapurna Bhavan 300",55
+647,"Arjun","Dragon Wok 79",60
+653,"Sneha","Chai & Chat 25",53
+658,"Meera","Golden Spoon 270",55
+660,"Anjali","Flavours of India 186",58
+663,"Sara","Pizza Junction 40",47
+667,"Sara","Madras Cafe 257",52
+669,"Anjali","South Spice 3",52
+671,"Anika","Taste of Punjab 110",46
+676,"Ananya","Royal Tandoor 54",53
+677,"Vivaan","Golden Spoon 203",57
+679,"Ira","Masala Magic 63",51
+682,"Swara","Flavours of India 251",60
+684,"Riya","Dragon Wok 79",59
+686,"Ayaan","Curry Kingdom 278",54
+690,"Ananya","Chai & Chat 284",56
+693,"Varun","Curry Kingdom 179",60
+696,"Anjali","Taste of Punjab 167",47
+697,"Vivaan","Punjabi Dhaba 11",57
+701,"Simran","Punjabi Dhaba 136",56
+704,"Kavya","Urban Tadka 259",54
+705,"Swara","Pizza Junction 264",55
+707,"Pooja","Biryani House 138",59
+712,"Ananya","Golden Spoon 249",47
+714,"Yash","Curry Kingdom 91",51
+717,"Sneha","Pizza Junction 62",57
+718,"Swara","Golden Spoon 255",58
+720,"Deepak","The Food Studio 90",48
+722,"Tanya","Royal Tandoor 143",50
+724,"Atharv","Masala Magic 63",48
+726,"Sara","Royal Tandoor 225",46
+727,"Yash","Mumbai Masala 252",46
+732,"Harsh","Bombay Bistro 211",50
+737,"Sai","Flavours of India 61",53
+740,"Shaurya","South Spice 145",46
+741,"Vivaan","Golden Spoon 149",59
+742,"Tanya","Biryani House 235",50
+743,"Neha","Madras Cafe 109",47
+745,"Amit","Delhi Darbar 24",52
+751,"Aditya","Biryani House 285",48
+755,"Bhavya","South Spice 93",52
+756,"Ira","Madras Cafe 109",53
+759,"Yash","Burger Factory 236",50
+760,"Manav","Flavours of India 169",59
+764,"Shaurya","Pizza Junction 62",47
+766,"Aditya","Mumbai Masala 244",58
+767,"Shreya","Mumbai Masala 96",47
+769,"Anjali","The Food Studio 43",47
+772,"Ananya","Annapurna Bhavan 218",49
+775,"Arjun","Pizza Junction 161",49
+781,"Raj","Bombay Bistro 97",50
+784,"Kavya","Dragon Wok 242",57
+786,"Aniket","Delhi Darbar 254",55
+787,"Kavya","Golden Spoon 249",59
+788,"Bhavya","The Hungry Panda 119",53
+789,"Raj","Pizza Junction 33",46
+791,"Deepak","Chutney Express 177",52
+797,"Komal","Chai & Chat 17",47
+799,"Krishna","The Curry Leaf 137",52
+806,"Aanya","Annapurna Bhavan 126",46
+807,"Saanvi","Saffron Delight 212",53
+808,"Nikhil","South Spice 227",53
+810,"Aditya","Spice Villa 295",53
+816,"Payal","Curry Kingdom 12",57
+819,"Manav","Punjabi Dhaba 233",57
+821,"Aditya","Royal Tandoor 72",53
+822,"Shaurya","Delhi Darbar 299",49
+823,"Ananya","The Food Studio 42",47
+824,"Reyansh","Pizza Junction 40",53
+825,"Tanya","Punjabi Dhaba 136",60
+826,"Saanvi","Chai & Chat 214",52
+828,"Atharv","Curry Kingdom 287",58
+829,"Kavya","Golden Spoon 293",53
+834,"Karthik","Saffron Delight 71",49
+835,"Vivaan","Taste of Punjab 167",59
+836,"Tanya","Delhi Darbar 174",48
+838,"Meera","Golden Spoon 44",54
+839,"Pooja","The Hungry Panda 268",52
+841,"Anjali","Pizza Junction 228",58
+846,"Sneha","Flavours of India 51",46
+847,"Vivaan","The Curry Leaf 27",58
+849,"Shreya","Taste of Punjab 248",60
+851,"Pooja","Pizza Junction 156",48
+854,"Simran","The Food Studio 86",50
+855,"Anika","Dragon Wok 180",57
+858,"Swara","Delhi Darbar 176",48
+859,"Karthik","Saffron Delight 175",58
+861,"Ishaan","Biryani House 285",51
+862,"Bhavya","Punjabi Dhaba 276",48
+865,"Saanvi","The Food Studio 99",60
+871,"Diya","Tandoori Nights 130",49
+875,"Deepak","Rasoi Ghar 13",47
+877,"Nandini","Punjabi Dhaba 222",60
+879,"Riya","Kolkata Kitchen 122",59
+882,"Shreya","Chai & Chat 53",55
+884,"Sara","Punjabi Dhaba 233",47
+886,"Lavanya","Flavours of India 35",56
+887,"Amit","Flavours of India 216",59
+888,"Bhavya","Bombay Bistro 31",57
+890,"Manav","Rasoi Ghar 150",53
+894,"Siddharth","Royal Tandoor 54",51
+897,"Sara","Curry Kingdom 38",55
+899,"Bhavya","Mumbai Masala 135",55
+901,"Navya","Delhi Darbar 174",49
+904,"Saanvi","Annapurna Bhavan 126",57
+905,"Vivaan","Annapurna Bhavan 168",60
+907,"Shreya","The Food Studio 86",52
+908,"Payal","CafÃ© Masaledar 165",53
+910,"Siddharth","Kolkata Kitchen 107",48
+913,"Tanya","Rasoi Ghar 22",59
+923,"Diya","Taste of Punjab 108",55
+925,"Ira","Punjabi Dhaba 276",57
+926,"Myra","Dragon Wok 79",60
+928,"Raj","Kolkata Kitchen 56",48
+931,"Ishaan","Delhi Darbar 120",53
+932,"Nikhil","Madras Cafe 6",46
+934,"Ishaan","Golden Spoon 67",47
+936,"Reyansh","The Food Studio 104",48
+937,"Tanya","Golden Spoon 270",51
+939,"Arjun","Biryani House 201",46
+941,"Bhavya","South Spice 123",60
+942,"Sneha","Punjabi Dhaba 112",55
+943,"Aniket","Urban Tadka 259",48
+944,"Bhavya","Mughal Mahal 237",60
+946,"Komal","Annapurna Bhavan 168",49
+953,"Ishaan","The Curry Leaf 103",46
+955,"Priya","Kolkata Kitchen 56",55
+958,"Bhavya","South Spice 34",59
+959,"Muhammad","Bombay Bistro 211",51
+961,"Aditya","Masala Magic 69",60
+962,"Meera","Flavours of India 35",58
+964,"Pari","Spice Villa 159",47
+968,"Ira","Delhi Darbar 176",54
+969,"Muhammad","Biryani House 114",53
+971,"Siddharth","Chai & Chat 65",57
+972,"Siddharth","Spice Villa 121",47
+973,"Rahul","Annapurna Bhavan 126",58
+975,"Riya","The Food Studio 86",47
+976,"Manav","Tandoori Nights 247",47
+978,"Saanvi","Mumbai Masala 146",58
+983,"Manav","Curry Kingdom 261",60
+984,"Sneha","Annapurna Bhavan 218",50
+985,"Vivaan","Biryani House 76",49
+995,"Anika","Biryani House 133",60
+997,"Nikhil","Annapurna Bhavan 300",51
+998,"Harsh","The Curry Leaf 137",57
+999,"Varun","The Hungry Panda 268",58
+1000,"Vivaan","Golden Spoon 249",58

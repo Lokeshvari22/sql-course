@@ -1,0 +1,4 @@
+"discount_range","total_orders","total_revenue_before_discount","total_revenue_after_discount","total_discount_given","discount_pct"
+"100+","675","888156.55","751682.24","136474.31","15.37"
+"0-50","179","250531.12","246015.76","4515.36","1.80"
+"50-100","146","200125.95","189181.93","10944.02","5.47"
